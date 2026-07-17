@@ -6,7 +6,7 @@
 :root {
   --shiny-base: #64cefb;
   --shiny-shine: #ffffff;
-  --accent-blue: #5b5bf5;
+  --accent-blue: #3533cd;
   --border-gray: #374151; /* gray-700 */
 }
 
@@ -128,40 +128,24 @@ button {
 }
 
 .logo {
-  display: flex;
-  flex-direction: column;
-  line-height: 0.95;
+  display: inline-flex;
+  align-items: center;
 }
 
-.logo__line {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 700;
-  font-size: 1.125rem;
-  letter-spacing: -0.01em;
-  color: #ffffff;
+.logo__img {
+  display: block;
+  height: 2.25rem;
+  width: auto;
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 0.6rem;
+  padding: 0.4rem 0.7rem;
 }
 
 @media (min-width: 768px) {
-  .logo__line {
-    font-size: 1.25rem;
+  .logo__img {
+    height: 2.75rem;
+    padding: 0.45rem 0.85rem;
   }
-}
-
-.logo__line--accent {
-  background: linear-gradient(90deg, #ffffff 0%, var(--accent-blue) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.logo__tag {
-  margin-left: 0.35rem;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.45em;
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  color: var(--accent-blue);
-  vertical-align: middle;
 }
 
 .nav-pill {

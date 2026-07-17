@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atwater Grove | Tenant Advisory</title>
+  <meta name="description" content="Atwater Grove helps businesses navigate commercial real estate with clarity, strategy, and confidence. Independent tenant advisory for leases, site selection, and negotiation." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="hero" id="home">
+
+    <!-- Video background -->
+    <video class="hero__video" autoplay loop muted playsinline poster="">
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Dark overlay for readability -->
+    <div class="hero__overlay"></div>
+
+    <!-- Content -->
+    <div class="hero__content">
+
+      <!-- Header: logo + nav -->
+      <header class="site-header">
+        <div class="container header-row">
+
+          <a href="#home" class="logo">
+            <span class="logo__line logo__line--accent">ATWATER</span>
+            <span class="logo__line">GROVE <span class="logo__tag">TENANT ADVISORY</span></span>
+          </a>
+
+          <nav class="nav-pill" aria-label="Primary">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#about" class="nav-link">About Us</a>
+            <a href="#contact" class="nav-link nav-link--icon">
+              Contact Us
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </nav>
+
+          <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <svg id="icon-menu" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg id="icon-close" class="icon icon--hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile menu panel -->
+        <div id="mobile-menu" class="mobile-menu">
+          <div class="container">
+            <div class="mobile-menu__panel">
+              <a href="#home" class="mobile-menu__link">Home</a>
+              <a href="#services" class="mobile-menu__link">Services</a>
+              <a href="#about" class="mobile-menu__link">About Us</a>
+              <a href="#contact" class="mobile-menu__link mobile-menu__link--icon">
+                Contact Us
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Intro section -->
+      <div class="container intro-row">
+        <p class="intro-text">
+          Atwater Grove helps businesses navigate commercial real estate with clarity, strategy, and confidence. From lease review and site evaluation to negotiation support and occupancy planning, we advocate exclusively for tenants.
+        </p>
+        <p class="intro-text intro-text--right">
+          Independent Advice. Smarter Leases. Better Locations.
+        </p>
+      </div>
+
+      <!-- Main hero content -->
+      <div class="hero-main">
+        <div class="hero-main__inner">
+
+          <p class="eyebrow">Tenant Advisory Built Around Your Business</p>
+
+          <h1 class="headline">
+            <span class="headline__line">Occupy</span>
+            <span class="headline__line shiny-text">Smarter.</span>
+          </h1>
+
+          <p class="supporting-copy">
+            Commercial real estate decisions can shape your business for years. Atwater Grove provides clear, tenant-focused guidance so you can evaluate opportunities, understand lease obligations, negotiate from a stronger position, and move forward with confidence.
+          </p>
+
+          <div class="cta-row">
+            <button type="button" class="btn-primary">
+              Schedule a Tenant Consultation
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+
+            <a href="#services" class="btn-secondary">
+              Explore Our Services
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 6 15 12 9 18"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service highlights -->
+      <div class="container services-row">
+        <div class="services-grid">
+          <div class="service-item">
+            <h3 class="service-item__title">Lease Review</h3>
+            <p class="service-item__desc">Understand obligations, costs, and risks before you commit.</p>
+          </div>
+          <div class="service-item">
+            <h3 class="service-item__title">Site Selection</h3>
+            <p class="service-item__desc">Compare locations through a practical business and occupancy lens.</p>
+          </div>
+          <div class="service-item">
+            <h3 class="service-item__title">Negotiation Support</h3>
+            <p class="service-item__desc">Strengthen your position with clear, tenant-focused strategy.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
